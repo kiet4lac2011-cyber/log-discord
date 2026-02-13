@@ -49,6 +49,7 @@ class LogDiscord {
 
     // Attach modules for compatibility
     this.logger = Logger;
+    this.utils = require("./utils/discordUtils");
     
     this.setupEvents();
   }
